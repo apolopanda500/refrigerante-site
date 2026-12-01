@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-28T00:16:20.271Z",
+  "geradoEm": "2026-12-01T03:20:32.240Z",
   "fonte": "https://refrigerantesconvencaorio.entregaaki.app.br/Principal/Publico/Produtos",
   "gruposOficiais": {
     "Grupo500000001": "DESTAQUES",
@@ -135,6 +135,14 @@
       "pr": "R$ 27,50",
       "im": "img/cat/100000452.jpg",
       "key": "100000452"
+    },
+    {
+      "ct": "2l",
+      "nm": "Limão 2 litros",
+      "ds": "Pacote com 6 un.",
+      "pr": "R$ 27,50",
+      "im": "img/cat/100000456.jpg",
+      "key": "100000456"
     },
     {
       "ct": "2l",
