@@ -1,7 +1,8 @@
 {
-  "geradoEm": "2026-12-15T13:04:27.163Z",
+  "geradoEm": "2026-12-16T06:11:12.795Z",
   "fonte": "https://refrigerantesconvencaorio.entregaaki.app.br/Principal/Publico/Produtos",
   "gruposOficiais": {
+    "Grupo500000003": "ENERGETICOS",
     "Grupo500000001": "DESTAQUES",
     "Grupo100000006": "REFRIGERANTES 2L",
     "Grupo100000004": "REFRIGERANTES 350ML",
@@ -55,6 +56,14 @@
       "pr": "R$ 18,49",
       "im": "img/cat/500000190.jpg",
       "key": "500000190"
+    },
+    {
+      "ct": "mx",
+      "nm": "Energético Msx Melancia",
+      "ds": "Ver detalhes",
+      "pr": "R$ 31,00",
+      "im": "img/cat/500000384.jpg",
+      "key": "500000384"
     },
     {
       "ct": "re",
