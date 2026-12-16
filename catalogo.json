@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T07:49:11.612Z",
+  "geradoEm": "2026-12-16T21:27:13.373Z",
   "fonte": "https://refrigerantesconvencaorio.entregaaki.app.br/Principal/Publico/Produtos",
   "gruposOficiais": {
     "Grupo500000003": "ENERGETICOS",
@@ -50,14 +50,6 @@
   ],
   "produtos": [
     {
-      "ct": "ch",
-      "nm": "Chopp Galega Radler 300ml Com 6 Und.",
-      "ds": "Ver detalhes",
-      "pr": "R$ 18,49",
-      "im": "img/cat/500000190.jpg",
-      "key": "500000190"
-    },
-    {
       "ct": "mx",
       "nm": "Energético Msx Melancia",
       "ds": "Ver detalhes",
@@ -72,14 +64,6 @@
       "pr": "R$ 25,00",
       "im": "img/cat/100000425.jpg",
       "key": "100000425"
-    },
-    {
-      "ct": "ch",
-      "nm": "Chopp Galega Radler 300ml Com 6 Und.",
-      "ds": "Ver detalhes",
-      "pr": "R$ 18,49",
-      "im": "img/cat/500000190.jpg",
-      "key": "500000190"
     },
     {
       "ct": "mx",
@@ -115,14 +99,6 @@
     },
     {
       "ct": "2l",
-      "nm": "Abacaxi 2 litros",
-      "ds": "Pacote com 6 un.",
-      "pr": "R$ 27,50",
-      "im": "img/cat/100000395.jpg",
-      "key": "100000395"
-    },
-    {
-      "ct": "2l",
       "nm": "Cola 2 litros",
       "ds": "Pacote com 6 un.",
       "pr": "R$ 29,00",
@@ -155,19 +131,19 @@
     },
     {
       "ct": "2l",
+      "nm": "Limão 2 litros",
+      "ds": "Pacote com 6 un.",
+      "pr": "R$ 27,50",
+      "im": "img/cat/100000456.jpg",
+      "key": "100000456"
+    },
+    {
+      "ct": "2l",
       "nm": "Uva 2 litros",
       "ds": "Pacote com 6 un.",
       "pr": "R$ 27,50",
       "im": "img/cat/100000484.jpg",
       "key": "100000484"
-    },
-    {
-      "ct": "2l",
-      "nm": "Vitts limão 2 litros",
-      "ds": "Pacote com 6 un.",
-      "pr": "R$ 28,00",
-      "im": "img/cat/100000487.jpg",
-      "key": "100000487"
     },
     {
       "ct": "35",
