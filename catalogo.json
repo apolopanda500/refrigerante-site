@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T23:19:45.462Z",
+  "geradoEm": "2026-12-22T19:43:42.215Z",
   "fonte": "https://refrigerantesconvencaorio.entregaaki.app.br/Principal/Publico/Produtos",
   "gruposOficiais": {
     "Grupo500000003": "ENERGETICOS",
@@ -50,6 +50,14 @@
   ],
   "produtos": [
     {
+      "ct": "ch",
+      "nm": "Chopp Galega Radler 300ml Com 6 Und.",
+      "ds": "Ver detalhes",
+      "pr": "R$ 18,49",
+      "im": "img/cat/500000190.jpg",
+      "key": "500000190"
+    },
+    {
       "ct": "mx",
       "nm": "Energético Msx Melancia",
       "ds": "Ver detalhes",
@@ -64,6 +72,14 @@
       "pr": "R$ 25,00",
       "im": "img/cat/100000425.jpg",
       "key": "100000425"
+    },
+    {
+      "ct": "ch",
+      "nm": "Chopp Galega Radler 300ml Com 6 Und.",
+      "ds": "Ver detalhes",
+      "pr": "R$ 18,49",
+      "im": "img/cat/500000190.jpg",
+      "key": "500000190"
     },
     {
       "ct": "mx",
@@ -128,6 +144,14 @@
       "pr": "R$ 27,00",
       "im": "img/cat/100000446.jpg",
       "key": "100000446"
+    },
+    {
+      "ct": "2l",
+      "nm": "Laranja 2 litros",
+      "ds": "Pacote com 6 un.",
+      "pr": "R$ 27,50",
+      "im": "img/cat/100000452.jpg",
+      "key": "100000452"
     },
     {
       "ct": "2l",
@@ -288,14 +312,6 @@
       "pr": "R$ 29,50",
       "im": "img/cat/100000614.jpg",
       "key": "100000614"
-    },
-    {
-      "ct": "ch",
-      "nm": "Chopp Ravache Ipa 500ml Pet",
-      "ds": "Pacote com 6 un.",
-      "pr": "R$ 29,50",
-      "im": "img/cat/500000022.jpg",
-      "key": "500000022"
     },
     {
       "ct": "ch",
